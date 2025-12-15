@@ -2,6 +2,11 @@ import cv2
 import numpy as np
 import time
 
+# ==========================================
+# Harry Potter Invisibility Cloak
+# Developer: CodeXpert
+# ==========================================
+
 def create_background(cap, num_frames=30):
     print("\n" + "="*50)
     print("MOVE OUT OF FRAME NOW!")
@@ -44,6 +49,9 @@ def nothing(x):
     pass
 
 def main():
+    print("=" * 60)
+    print("  Harry Potter Invisibility Cloak - by CodeXpert")
+    print("=" * 60)
     print("OpenCV version:", cv2.__version__)
 
     # Try different camera indices
@@ -129,4 +137,4 @@ def main():
     cv2.destroyAllWindows()
 
 if __name__ == "__main__":
-    main()q
+    main()
